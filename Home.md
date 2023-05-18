@@ -3,10 +3,10 @@
 Welcome to the wiki of the "Lake Sediment Analysis" project. Our project is an interactive application for analyzing data regarding the content of chemical elements in the sediments of various lakes. The application uses data contained in an Excel file, which contains information about the names of the lakes, pH values, and the content of various chemical elements.
 
 ## Navigation
-* [Installation](https://chat.openai.com/c/851e3c64-ad9a-46bc-8b3d-9b28fcbb907c#installation)
-* [User Manual](https://chat.openai.com/c/851e3c64-ad9a-46bc-8b3d-9b28fcbb907c#user-manual)
-* [FAQ](https://chat.openai.com/c/851e3c64-ad9a-46bc-8b3d-9b28fcbb907c#faq)
-* [Support](https://chat.openai.com/c/851e3c64-ad9a-46bc-8b3d-9b28fcbb907c#support)
+* [Installation](installation)
+* [User Manual](user-manual)
+* [FAQ](faq)
+* [Support](support)
 
 ## Installation
 To use this application, you must have the following libraries installed:
